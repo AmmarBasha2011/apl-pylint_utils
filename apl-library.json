@@ -1,20 +1,20 @@
 {
-  "name": "pylint_utils",
-  "package": "pylint_utils",
-  "version": "1.0.0",
-  "title": "مكتبة pylint_utils — مكتبة pylint_utils للغة APL للغة APL",
-  "description": "مكتبة pylint_utils للغة APL. كلمات عربية للغة APL تلف حزمة pylint_utils.",
-  "entry": "pylint_utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylint_utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylint_utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylint_utils"
+ "name": "pylint_utils",
+ "package": "pylint_utils",
+ "version": "1.0.0",
+ "title": "مكتبة pylint_utils للغة APL",
+ "description": "مكتبة pylint_utils للغة APL. كلمات عربية للغة APL تلف حزمة pylint_utils.",
+ "entry": "pylint_utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylint_utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylint_utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylint_utils"
 }
