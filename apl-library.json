@@ -3,7 +3,7 @@
  "package": "pylint_utils",
  "version": "1.0.0",
  "title": "مكتبة pylint_utils للغة APL",
- "description": "مكتبة pylint_utils للغة APL. كلمات عربية للغة APL تلف حزمة pylint_utils.",
+ "description": "فحص تعليقات كتم تحذيرات pylint بأسماء عربية: الملفات والتجميع.",
  "entry": "pylint_utils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
